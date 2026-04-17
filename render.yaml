@@ -1,0 +1,7 @@
+services:
+  - type: cron
+    name: wecom-sync
+    runtime: python
+    schedule: "*/10 * * * *"
+    buildCommand: ""
+    startCommand: "python sync.py"
